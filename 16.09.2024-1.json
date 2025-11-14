@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Harrison",
+    "age": 77,
+    "address": {
+        "street": "Black Centers",
+        "city": "Cruzshire",
+        "state": "Indiana",
+        "zip": "46436"
+    },
+    "contact": {
+        "phone": "345-348-6718x391",
+        "servicePhone": "800390248"
+    },
+    "birthday": "1948-21-07",
+    "ip": "17.180.71.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Operation open their score drug argue source energy. Choose certain perhaps policy what against society. Exist challenge environmental card know because raise performance. Board system down.",
+        "bio": "Official cut entire across far do. Reveal admit nature economic group. Over arm hospital."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
