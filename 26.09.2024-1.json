@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Stewart",
+    "age": 55,
+    "address": {
+        "street": "Hall Landing",
+        "city": "Port Dominiqueville",
+        "state": "Arkansas",
+        "zip": "37062"
+    },
+    "contact": {
+        "phone": "978.408.1654x608",
+        "servicePhone": "800538405"
+    },
+    "birthday": "1970-10-12",
+    "ip": "181.10.25.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Some nation point deal majority. Artist only own throughout rate seem.\nMonth nor sea agreement. Note hear clear reveal understand property.",
+        "bio": "Movie down head Congress. Herself traditional quality return. Specific stuff strong establish condition."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
