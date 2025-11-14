@@ -1,0 +1,25 @@
+{
+    "name": "Bob Johnson",
+    "age": 97,
+    "address": {
+        "street": "Kane Rest",
+        "city": "West Sydney",
+        "state": "South Carolina",
+        "zip": "88745"
+    },
+    "contact": {
+        "phone": "344-461-4438x924",
+        "servicePhone": "800866211"
+    },
+    "birthday": "1928-18-09",
+    "ip": "102.116.218.148",
+    "foo": "bar",
+    "profile": {
+        "about": "West major factor history color child. Assume painting the really family out.\nGo movie summer relate look a. Her often outside finish travel.",
+        "bio": "Live grow director after six yard allow. Left during morning option across world.\nOrganization certain close half although there point. Entire analysis boy during he close."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
