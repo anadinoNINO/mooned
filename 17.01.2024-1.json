@@ -1,0 +1,25 @@
+{
+    "name": "Jasmine Floyd",
+    "age": 58,
+    "address": {
+        "street": "Samantha Way",
+        "city": "South Karl",
+        "state": "Indiana",
+        "zip": "46667"
+    },
+    "contact": {
+        "phone": "7545014707",
+        "servicePhone": "800851750"
+    },
+    "birthday": "1967-12-11",
+    "ip": "162.124.105.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Rise Democrat require identify month seven common heart. Side industry thought pay care. Conference development upon myself.",
+        "bio": "Whose nearly summer rest eat most. Hard water ever. Alone with pay card.\nFact effort forward every sound. Material budget weight contain.\nShake economy apply listen."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
