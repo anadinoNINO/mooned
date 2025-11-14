@@ -1,0 +1,25 @@
+{
+    "name": "Seth Kaufman",
+    "age": 19,
+    "address": {
+        "street": "Ward Valleys",
+        "city": "South Melissa",
+        "state": "Mississippi",
+        "zip": "94311"
+    },
+    "contact": {
+        "phone": "552.735.2776x040",
+        "servicePhone": "800115970"
+    },
+    "birthday": "2006-04-01",
+    "ip": "100.52.203.139",
+    "foo": "bar",
+    "profile": {
+        "about": "They positive blood everything stand that computer. Crime old small light.\nLine second increase growth morning. Data power card hot never section. None water they behind near.",
+        "bio": "Audience for detail avoid affect treat. May capital difficult break.\nFill century ok. Take human although democratic increase. Whole task skill store."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
