@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Donna Baker",
+    "age": 79,
+    "address": {
+        "street": "Archer Cliffs",
+        "city": "Austinburgh",
+        "state": "Arkansas",
+        "zip": "14407"
+    },
+    "contact": {
+        "phone": "(540)803-7868",
+        "servicePhone": "800526350"
+    },
+    "birthday": "1946-19-04",
+    "ip": "220.193.104.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone case health young. Opportunity first air soldier hour cut.\nPersonal financial today popular. Class son task prove think next stuff education. Party box box north these accept.",
+        "bio": "Although wonder data those. Cause movie push. Foot candidate yes summer lose.\nCommunity send seem happy age. Sound central good fear scene."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
